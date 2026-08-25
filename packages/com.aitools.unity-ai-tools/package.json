@@ -1,0 +1,21 @@
+{
+  "name": "com.aitools.unity-ai-tools",
+  "version": "1.0.0",
+  "displayName": "Unity AI Tools",
+  "description": "本地 MCP 工具链的 Unity 编辑器侧插件：本地桥（127.0.0.1:8765）+ 19 个 AI 可调用工具（观察/操作/脚本），全部主线程执行，写操作带 AI 专属 Undo 组与场景 dirty 标记。不引入运行时包体，不修改玩家构建行为。与配套 MCP Server（unity-ai-mcp-server）配合使用。",
+  "unity": "2021.3",
+  "keywords": [
+    "mcp",
+    "ai",
+    "editor-tools",
+    "automation"
+  ],
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "author": {
+    "name": "unity-ai-tools contributors",
+    "url": ""
+  },
+  "license": "MIT"
+}

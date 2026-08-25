@@ -1,0 +1,19 @@
+{
+  "name": "unity-ai-mcp-server",
+  "version": "1.0.0",
+  "description": "本地 MCP Server：向 AI 客户端暴露 Unity 编辑器结构化工具（观察/操作/脚本，19 个）。与 Unity 嵌入式包 com.aitools.unity-ai-tools 配合，经 127.0.0.1 本地桥执行，零第三方依赖。",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "bin": {
+    "unity-ai-mcp": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "smoke": "node cli/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "unity-ai-tools contributors"
+}

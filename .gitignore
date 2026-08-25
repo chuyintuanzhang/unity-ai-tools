@@ -1,0 +1,15 @@
+# Node
+node_modules/
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+obj/
+bin/
+*.pid
+
+# System
+.DS_Store
+Thumbs.db
